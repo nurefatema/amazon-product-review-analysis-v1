@@ -1,0 +1,16 @@
+# Local datasets and generated Spark data
+data/
+output/*
+!output/figures/
+!output/figures/*.png
+*.parquet
+*.jsonl.gz
+# Python and environment files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.DS_Store
